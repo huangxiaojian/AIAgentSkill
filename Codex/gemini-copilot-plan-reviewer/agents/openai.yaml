@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Copilot Plan Reviewer"
+  short_description: "Review plans with Gemini or Copilot"
+  default_prompt: "Use $gemini-copilot-plan-reviewer to review the latest plan with Gemini or Copilot before implementation."
